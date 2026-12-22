@@ -1,0 +1,277 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Element orders in transitive wreath products and McCulloch and Lee's monolithic group question},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Finite groups; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Element orders in transitive wreath products\\
+and McCulloch and Lee's monolithic group question}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer both parts of McCulloch and Lee's Question~6.1(5)
+(arXiv:2602.19340v2, p.~29) affirmatively using transitive wreath products.
+Fix a nonabelian finite simple group of exponent \(e\) as the base factor.
+As the degree grows, the proportion of elements of order \(k\) can stay
+bounded away from zero exactly when \(k=me\) for an integer \(m\ge2\).
+For each such \(k\) the proportion can tend to one. At \(e\) itself,
+averaging fixed points gives the sharp leading term \(1/N\) in degree \(N\).
+\end{abstract}
+
+\section{Which orders persist?}
+
+McCulloch and Lee \cite[Question~6.1(5), p.~29]{ML} ask
+``Is there a choice of \(k\in\mathbb Z_{>0}\) and \(r\in(0,1)\) such that
+there are infinitely many finite non-soluble monolithic groups \(G\) with
+\(\rho_k(G)\ge r\)? What about \(\rho_k^*(G)\)?''
+Both answers are yes. In
+\(A_5\wr C_2^n\) with the regular action, every order divides \(60\),
+and a strict majority have order \(60\) precisely when \(n\ge4\).
+The change from \(30\) to \(60\) matters. In every transitive action
+of growing degree with the same base factor \(A_5\), even the fraction
+with order dividing \(30\) tends to zero.
+
+For an integer \(k\ge1\) and an element \(g\) of a finite group \(G\),
+write \(o(g)\) for its order and put, as in \cite[Definition~2.1, p.~3]{ML},
+\[
+ \rho_k(G)=\frac{|\{g\in G:o(g)\mid k\}|}{|G|},\qquad
+ \rho^*_k(G)=\frac{|\{g\in G:o(g)=k\}|}{|G|}.
+\]
+A finite group is \emph{monolithic} if it has a unique minimal nontrivial
+normal subgroup, called its \emph{monolith}.
+
+The exponent of a finite group is the least common multiple of its element
+orders. For a group \(S\) and a permutation group \(T\) on \(X\), write
+\[
+ W=S\wr_X T=S^X\rtimes T,\qquad
+ (f,t)(h,u)=(f(t\cdot h),tu),\qquad (t\cdot h)(x)=h(t^{-1}x),
+\]
+where functions multiply pointwise. In the regular action \(X=T\)
+with left multiplication, we omit the subscript.
+
+\begin{theorem}\label{main}
+Fix a nonabelian finite simple group \(S\) of exponent \(e\) and an integer
+\(k\ge1\). For each transitive permutation group \(T\) on a set \(X\)
+of size \(N\ge1\), the wreath product \(W=S^X\rtimes T\) is non-soluble with monolith
+\(S^X\). Write \(\rho_k,\rho_k^*\) for the proportions of elements of
+order dividing \(k\) and of order \(k\), respectively. The following are equivalent.
+\begin{enumerate}
+\item Along some sequence of such groups with \(N\to\infty\),
+\(\rho_k(W)\) stays bounded away from zero.
+\item Along some such sequence, \(\rho_k(W)=1\) and \(\rho_k^*(W)\to1\).
+\item \(k=me\) for an integer \(m\ge2\).
+\end{enumerate}
+\end{theorem}
+
+\newpage
+\section{The cost of moving points}
+
+The structural argument is the one given for regular products by
+Belyaev, Grigorchuk and Shumyatsky \cite[p.~4, after Lemma~2.2]{BGS}.
+For counting, we use Ore's cycle formula \cite[Theorem~4]{Ore},
+in the general wreath-product form of
+\cite[Corollary~15 and Lemma~16, p.~9]{BNRW}. Sarkar counts orders
+in regular products \cite[proof of Theorem~1, pp.~4--5]{Sa}.
+McCulloch and Lee bound proportions in automorphism cosets by products
+over cycles \cite[Lemma~4.3, pp.~13--14, (4.3.2)]{ML}.
+Here we average over the top group to retain the effect of transitivity.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Put \(B=S^X\). Each coordinate subgroup \(S_x\) is non-soluble since
+\(S\) is nonabelian simple and hence perfect. Conjugation by \((f,t)\)
+sends \(S_x\) to \(S_{tx}\). An element centralizing \(B\) must fix
+every point, so lies in \(Z(B)=1\). Every nontrivial normal subgroup
+\(H\) thus satisfies \(1\ne[H,B]\le H\cap B\). Take \(b\in H\cap B\)
+with \(b(x)\ne1\). Commuting \(b\) with a suitable element of \(S_x\)
+gives a nonidentity element in \(H\cap S_x\), since \(Z(S)=1\).
+Simplicity gives \(S_x\le H\), and transitivity gives \(B\le H\).
+
+Fix \(t\in T\). For each cycle \(C\) of length \(d_C\), including
+fixed points, choose \(x\in C\) and put
+\(P_C=f(x)f(t^{-1}x)\cdots f(t^{-(d_C-1)}x)\).
+Any power killing \((f,t)\) has exponent divisible by every \(d_C\).
+After \(d_C\) steps the permutation on \(C\) is trivial and the function
+on \(C\) has entries conjugate to \(P_C\), by cyclic rotation. Hence
+\begin{equation}\label{cycle}
+ o(f,t)=\operatorname{lcm}_{C}\bigl(d_C\,o(P_C)\bigr).
+\end{equation}
+For uniform \(f\), the products are independent and uniform in \(S\).
+The cycles are disjoint and all but one entry on each cycle can be
+chosen freely for any prescribed product.
+
+Put \(a=\max_{p\mid e,\ p\ \mathrm{prime}}\rho_{e/p}(S)<1\), since
+no proper divisor of \(e\) kills every element. Whenever \(e\nmid j\),
+\(\gcd(e,j)\) divides some \(e/p\), so \(\rho_j(S)\le a\).
+If some \(d_C\nmid k\), the conditional probability of order dividing
+\(k\) vanishes. Otherwise it equals
+\(\prod_C\rho_{k/d_C}(S)\). When \(e\nmid k\), each factor is at most
+\(a\), and there are at least \(N/k\) cycles. Thus \(\rho_k(W)\le a^{N/k}\).
+
+For \(k=e\), only the nontrivial cycles cost a factor of at most \(a\).
+If \(t\) fixes \(F\) points, the conditional probability is at most
+\(a^{(N-F)/e}\), since contributing cycles have length at most \(e\).
+Convexity bounds this by the chord
+\(F/N+(1-F/N)a^{N/e}\). The mean of \(F\) is one, since each point
+has stabilizer of index \(N\). Consequently
+\begin{equation}\label{bound}
+ \rho_e^*(W)\le\rho_e(W)\le N^{-1}+(1-N^{-1})a^{N/e}.
+\end{equation}
+This proves (1) implies (3).
+
+Suppose now that \(k=me\) with \(m\ge2\). Take \(T=C_m^n\), the
+direct product of \(n\) cyclic groups of order \(m\), acting regularly.
+The orders \(|W|=|S|^{m^n}m^n\) increase strictly, and \(W/B\cong T\).
+All cycles of \(t\) have length \(d=o(t)\mid m\), so \eqref{cycle}
+gives \(o(f,t)\mid me\). To attain \(me\) we need \(d=m\) and
+the least common multiple of the \(m^{n-1}\) product orders to be \(e\).
+If \(d<m\), then \(t\) is killed by \(m/\ell\) for some prime
+\(\ell\mid m\), an event of probability \(\ell^{-n}\) for each such
+\(\ell\). Conditional on \(d=m\), a proper least common multiple
+requires every product to be killed by \(e/p\) for some prime \(p\mid e\).
+The union bound gives, with both sums over primes,
+\begin{equation}\label{tail}
+ 1-\rho_{me}^*(W)\le \sum_{\ell\mid m}\ell^{-n}
+      +\sum_{p\mid e}\rho_{e/p}(S)^{m^{n-1}}\longrightarrow0 .
+\end{equation}
+This proves (3) implies (2), and (2) implies (1) immediately.
+\end{proof}
+
+\newpage
+\begin{corollary}
+Fix a nonabelian finite simple group \(S\) of exponent \(e\).
+As \(T\) ranges over transitive permutation groups on a set \(X\) of size \(N\),
+the maximum proportion in \(S^X\rtimes T\) of elements of order dividing
+\(e\) and the maximum proportion of elements of order exactly \(e\)
+are both asymptotic to \(1/N\) as \(N\to\infty\).
+\end{corollary}
+\begin{proof}
+Take \(T=C_N\) acting regularly. Its identity has probability \(1/N\).
+Above it the proportion of elements of order \(e\) is at least
+\(1-\sum_{p\mid e,\ p\ \mathrm{prime}}\rho_{e/p}(S)^N\)
+by the same argument, as in \cite[Lemma~2.2, p.~4]{ML}.
+Apply \eqref{bound} and use \(Na^{N/e}\to0\).
+\end{proof}
+
+\begin{corollary}
+Let \(S\) be a nonabelian finite simple group of exponent \(e\).
+For every integer \(m\ge2\), the supremum of the proportion of elements of
+order \(me\) among finite non-soluble monolithic groups with abelian
+quotient by the monolith is one. The supremum is unattained.
+The corresponding maximum for orders dividing \(me\) is one.
+\end{corollary}
+\begin{proof}
+Use the regular products above. The identity never has order \(me\).
+\end{proof}
+
+This adds the structural restrictions to \cite[Theorem~1.3(3), p.~3]{ML}
+for these \(k\). In the unrestricted setting, Question~2.4 of \cite[p.~4]{ML}
+already has the value one here for the supremum and maximum of the
+dividing proportion by Proposition~2.5(1) on p.~5. The quotient reduction
+in Corollary~2.7 on the same page concerns the dividing proportion.
+It need not preserve exact orders. Indeed the quotient \(T\) above
+has no element of order \(me\).
+
+\section{The threshold for order sixty}
+
+Take \(S=A_5\), the alternating group on five letters.
+Its nonidentity elements are the \(15\) double transpositions,
+\(20\) three-cycles and \(24\) five-cycles, by choosing their supports
+and then their cycles. Thus \(e=30\). For completeness, their centralizers
+in the symmetric group have orders \(8,6,5\), respectively, by permuting
+equal-length cycles and rotating each cycle. The first two contain odd
+permutations, and the last is cyclic of order five. Hence the nonidentity
+class sizes in \(A_5\) are \(15,20,12,12\). Adding one to any nonempty
+proper subsum gives no divisor of \(60\), proving simplicity.
+
+\newpage
+\begin{corollary}\label{threshold}
+For \(n\ge1\), let \(G_n=A_5\wr C_2^n\) be the regular wreath product
+of the alternating group on five letters by the elementary abelian group
+of order \(2^n\). Every element has order dividing \(60\).
+The proportion \(\rho^*_{60}(G_n)\) of elements of order \(60\)
+exceeds \(1/2\) exactly for \(n\ge4\), and
+\(1-\rho^*_{60}(G_n)\sim 2^{-n}\) as \(n\to\infty\).
+\end{corollary}
+
+\begin{proof}
+The base has exponent \(30\). Outside it, \eqref{cycle} shows that order
+\(60\) occurs exactly when the \(q=2^{n-1}\) products include all three
+orders \(2,3,5\). Let \(F(q)\) be the probability of this event. Then
+\[
+ \rho^*_{60}(G_n)=(1-2^{-n})F(q).
+\]
+The first factor is the fraction outside the base. For \(F(q)\) we use
+Lee's direct-power count \cite[Problem~21.43, p.~190]{K} with \(q\) factors.
+Excluding one order leaves \(45,40,36\) choices respectively.
+Excluding two leaves \(25,21,16\) according as the allowed nonidentity
+order is \(5,3,2\). Only the identity avoids all three. Inclusion-exclusion gives
+\[
+ 60^q F(q)=60^q-45^q-40^q-36^q+25^q+21^q+16^q-1.
+\]
+For \(n=1,2\) there are too few products, and for \(n=3\) the formula
+gives \(\rho^*_{60}(G_3)=427/1200\).
+For \(n\ge4\), we have \(q\ge8\), so
+\(1-F(q)\le3(3/4)^q<3/8\).
+Consequently \(\rho^*_{60}(G_n)>(15/16)(5/8)>1/2\).
+Since \(2^n(3/4)^{2^{n-1}}\to0\), the missing proportion is asymptotic
+to the fraction in the base.
+\end{proof}
+
+Thus both parts of Question~6.1(5) have affirmative answers with \(k=60\)
+and every fixed \(0<r<1\) for all sufficiently large \(n\).
+For \(r=1/2\), rank four suffices. These monolithic groups also disprove
+Deaconescu's conjecture \cite[Problem~21.43, p.~190]{K}
+\cite[Conjecture~1.1, p.~2]{ML} that a finite group must be soluble
+if at least half its elements have the same order.
+The wreath product argument gives no general answer to Questions~6.1(1)--(4).
+
+\paragraph{Verification.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/WreathProducts/McCullochLee.lean#L816}{Lean theorem on the order-60 family}
+gives pairwise nonisomorphism and, for \(n\ge4\), finiteness,
+non-solubility, the least nontrivial normal base, quotient \(C_2^n\),
+the divisibility \(o(g)\mid60\) for every \(g\),
+and the strict majority of order \(60\). The classification, estimates, exact count and
+small ranks have written proofs. The accompanying calculation checks the
+pair products and the formula for ranks one through six.
+
+\begin{thebibliography}{9}
+\bibitem{BGS} V.~Belyaev, R.~Grigorchuk and P.~Shumyatsky,
+\emph{On just-infiniteness of locally finite groups and their \(C^*\)-algebras},
+\href{https://arxiv.org/abs/1606.07648v1}{arXiv:1606.07648v1} (2016).
+\bibitem{BNRW} D.~Bernhardt, A.~C.~Niemeyer, F.~Rober and L.~Wollenhaupt,
+\emph{Conjugacy classes and centralisers in wreath products},
+\href{https://arxiv.org/abs/2107.04645v2}{arXiv:2107.04645v2} (2021).
+\bibitem{ML} Ryan McCulloch and Lee Tae Young,
+\emph{Finite groups with many elements of the same order},
+\href{https://arxiv.org/abs/2602.19340v2}{arXiv:2602.19340v2} (2026).
+\bibitem{Ore} O.~Ore, \emph{Theory of monomial groups},
+\href{https://doi.org/10.1090/S0002-9947-1942-0005739-6}{Trans. Amer. Math. Soc. \textbf{51} (1942), 15--64}.
+\bibitem{Sa} S.~Sarkar, \emph{Average order in wreath products},
+\href{https://arxiv.org/abs/2203.14548v1}{arXiv:2203.14548v1} (2022).
+\bibitem{K} E.~I.~Khukhro and V.~D.~Mazurov (eds.),
+\href{https://kourovkanotebookorg.wordpress.com/wp-content/uploads/2026/12/21tkt-2.pdf#page=190}{\emph{Unsolved Problems in Group Theory. The Kourovka Notebook, No.~21}},
+Novosibirsk (2026), Problem~21.43, solution by Lee Tae Young.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

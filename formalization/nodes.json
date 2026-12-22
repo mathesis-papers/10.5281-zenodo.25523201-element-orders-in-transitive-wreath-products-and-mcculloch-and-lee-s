@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:mcculloch-lee-2026-monolithic-order-proportions:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/WreathProducts/McCullochLee.lean"
+      },
+      "lineage": "collected:mcculloch-lee-2026-monolithic-order-proportions:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mcculloch-lee-2026-monolithic-order-proportions",
+      "scope": "in_scope",
+      "statement": "Fix a nonabelian finite simple group \\(S\\) of exponent \\(e\\) and an integer\n\\(k\\ge1\\). For each transitive permutation group \\(T\\) on a set \\(X\\)\nof size \\(N\\ge1\\), the wreath product \\(W=S^X\\rtimes T\\) is non-soluble with monolith\n\\(S^X\\). Write \\(\\rho_k,\\rho_k^*\\) for the proportions of elements of\norder dividing \\(k\\) and of order \\(k\\), respectively. The following are equivalent.\n\\begin{enumerate}\n\\item Along some sequence of such groups with \\(N\\to\\infty\\),\n\\(\\rho_k(W)\\) stays bounded away from zero.\n\\item Along some such sequence, \\(\\rho_k(W)=1\\) and \\(\\rho_k^*(W)\\to1\\).\n\\item \\(k=me\\) for an integer \\(m\\ge2\\).\n\\end{enumerate}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Element orders in transitive wreath products and McCulloch and Lee’s monolithic group question",
+      "toolchain": null,
+      "version": 1,
+      "work": "mcculloch-lee-2026-monolithic-order-proportions"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:mcculloch-lee-2026-monolithic-order-proportions:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/WreathProducts/McCullochLee.lean"
+      },
+      "lineage": "collected:mcculloch-lee-2026-monolithic-order-proportions:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mcculloch-lee-2026-monolithic-order-proportions",
+      "scope": "in_scope",
+      "statement": "Fix a nonabelian finite simple group \\(S\\) of exponent \\(e\\).\nAs \\(T\\) ranges over transitive permutation groups on a set \\(X\\) of size \\(N\\),\nthe maximum proportion in \\(S^X\\rtimes T\\) of elements of order dividing\n\\(e\\) and the maximum proportion of elements of order exactly \\(e\\)\nare both asymptotic to \\(1/N\\) as \\(N\\to\\infty\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Element orders in transitive wreath products and McCulloch and Lee’s monolithic group question",
+      "toolchain": null,
+      "version": 1,
+      "work": "mcculloch-lee-2026-monolithic-order-proportions"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:mcculloch-lee-2026-monolithic-order-proportions:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/WreathProducts/McCullochLee.lean"
+      },
+      "lineage": "collected:mcculloch-lee-2026-monolithic-order-proportions:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mcculloch-lee-2026-monolithic-order-proportions",
+      "scope": "in_scope",
+      "statement": "Let \\(S\\) be a nonabelian finite simple group of exponent \\(e\\).\nFor every integer \\(m\\ge2\\), the supremum of the proportion of elements of\norder \\(me\\) among finite non-soluble monolithic groups with abelian\nquotient by the monolith is one. The supremum is unattained.\nThe corresponding maximum for orders dividing \\(me\\) is one.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Element orders in transitive wreath products and McCulloch and Lee’s monolithic group question",
+      "toolchain": null,
+      "version": 1,
+      "work": "mcculloch-lee-2026-monolithic-order-proportions"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:mcculloch-lee-2026-monolithic-order-proportions:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/WreathProducts/McCullochLee.lean"
+      },
+      "lineage": "collected:mcculloch-lee-2026-monolithic-order-proportions:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mcculloch-lee-2026-monolithic-order-proportions",
+      "scope": "in_scope",
+      "statement": "For \\(n\\ge1\\), let \\(G_n=A_5\\wr C_2^n\\) be the regular wreath product\nof the alternating group on five letters by the elementary abelian group\nof order \\(2^n\\). Every element has order dividing \\(60\\).\nThe proportion \\(\\rho^*_{60}(G_n)\\) of elements of order \\(60\\)\nexceeds \\(1/2\\) exactly for \\(n\\ge4\\), and\n\\(1-\\rho^*_{60}(G_n)\\sim 2^{-n}\\) as \\(n\\to\\infty\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Element orders in transitive wreath products and McCulloch and Lee’s monolithic group question",
+      "toolchain": null,
+      "version": 1,
+      "work": "mcculloch-lee-2026-monolithic-order-proportions"
+    }
+  ]
+}
