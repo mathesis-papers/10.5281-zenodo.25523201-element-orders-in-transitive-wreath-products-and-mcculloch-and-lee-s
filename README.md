@@ -5,13 +5,15 @@
 We answer both parts of McCulloch and Lee’s Question 6.1(5) (arXiv:2602.19340v2, p. 29) affirmatively using transitive wreath products. Fix a nonabelian finite simple group of exponent e as the base factor. As the degree grows, the proportion of elements of order k can stay bounded away from zero exactly when k = me for an integer m ≥ 2. For each such k the proportion can tend to one. At e itself, averaging fixed points gives the sharp leading term 1/N in degree N.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25523202](https://doi.org/10.5281/zenodo.25523202)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25523201](https://doi.org/10.5281/zenodo.25523201)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [mcculloch-lee-2026-monolithic-order-proportions](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mcculloch-lee-2026-monolithic-order-proportions?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Element orders in transitive wreath products and McCulloch and Lee’s monolithic group question. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/mcculloch-lee-2026-monolithic-order-proportions?version=1
+Haobo Ma, Wenlin Zhang (2026). Element orders in transitive wreath products and McCulloch and Lee’s monolithic group question. Mathesis, version 1. https://doi.org/10.5281/zenodo.25523202
 
 ## Statement progress
 
